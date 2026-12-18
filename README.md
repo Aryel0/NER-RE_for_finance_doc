@@ -2,6 +2,10 @@
 
 An end-to-end NLP project for finding financial entities and the directed relationships between them. The pipeline combines financial-domain language modeling, span-aware NER, relation classification, and an evaluation that measures what happens when predicted entities—not just gold annotations—feed the relation model.
 
+## Contribution scope
+
+AI assistance (Copilot) was used to draft and organize this README only. This contribution does not claim authorship of the notebook, model, experiments, or the rest of the project.
+
 ## Results at a glance
 
 Held-out FIRE test-set results recorded in [`Project_NLP.ipynb`](Project_NLP.ipynb):
@@ -86,7 +90,3 @@ The training notebook saves its transformer checkpoint to `model/twoheadedmonste
 
 - Dataset: [FIRE](https://github.com/hmhamad/FIRE)
 - Encoder: [ProsusAI/finbert](https://huggingface.co/ProsusAI/finbert)
-
-## Contribution scope
-
-AI assistance (Copilot) was used to draft and organize this README only. This contribution does not claim authorship of the notebook, model, experiments, or the rest of the project.
