@@ -86,3 +86,7 @@ The training notebook saves its transformer checkpoint to `model/twoheadedmonste
 
 - Dataset: [FIRE](https://github.com/hmhamad/FIRE)
 - Encoder: [ProsusAI/finbert](https://huggingface.co/ProsusAI/finbert)
+
+## Contribution scope
+
+AI assistance (Copilot) was used to draft and organize this README only. This contribution does not claim authorship of the notebook, model, experiments, or the rest of the project.
